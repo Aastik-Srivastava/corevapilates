@@ -23,11 +23,7 @@ export default function HeroSection() {
       {/* Elegant Overlay */}
       <div className="absolute inset-0 z-10 bg-black/30" />
       
-      {/* Content */}
-      <div className="relative z-20 flex flex-col items-center justify-center text-center px-6 max-w-4xl mx-auto pt-20">
-        <div className="mb-6 inline-flex items-center justify-center rounded-full bg-white/10 backdrop-blur-md px-6 py-2 border border-white/20">
-          <span className="text-white text-sm font-medium tracking-wide">Grand Opening Offer — Flat 20% OFF on Memberships</span>
-        </div>
+      
         
         <h1 className="text-5xl md:text-7xl lg:text-8xl text-white font-serif tracking-tight leading-tight mb-6 drop-shadow-lg">
           COREVA
