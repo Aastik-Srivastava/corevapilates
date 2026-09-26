@@ -15,27 +15,26 @@ export default function HeroSection() {
     <section className="relative w-full min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image */}
       <div 
-        className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
-        style={{
-          backgroundImage: 'url("/images/hero-bg.jpg")'
-        }}
+        className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat" 
+        style={{ backgroundImage: 'url("/images/hero-bg.jpg")' }} 
       />
+      
       {/* Elegant Overlay */}
       <div className="absolute inset-0 z-10 bg-black/30" />
-      
-      
-        
+
+      {/* Content */}
+      <div className="relative z-20 flex flex-col items-center justify-center text-center px-6 max-w-4xl mx-auto pt-20">
         <h1 className="text-5xl md:text-7xl lg:text-8xl text-white font-serif tracking-tight leading-tight mb-6 drop-shadow-lg">
           COREVA
           <span className="block text-2xl md:text-3xl lg:text-4xl mt-4 font-light tracking-widest uppercase text-white/90 font-sans">
             Premium Pilates & Wellness Studio
           </span>
         </h1>
-        
+
         <p className="text-lg md:text-xl text-white/90 max-w-2xl font-light mb-12 drop-shadow">
           Strengthen your body. Elevate your life.
         </p>
-        
+
         <div className="flex flex-col sm:flex-row gap-6">
           <Button 
             size="lg" 
